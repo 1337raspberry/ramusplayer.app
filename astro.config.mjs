@@ -6,14 +6,14 @@ export default defineConfig({
   fonts: [
     {
       provider: fontProviders.local(),
-      name: "Bricolage Grotesque",
+      name: "Big Shoulders Display",
       cssVariable: "--font-display",
       fallbacks: ["system-ui", "sans-serif"],
       options: {
         variants: [
           {
-            src: ["./src/assets/fonts/BricolageGrotesque-Variable.woff2"],
-            weight: "200 800",
+            src: ["./src/assets/fonts/BigShouldersDisplay-Variable.woff2"],
+            weight: "600 900",
             style: "normal",
           },
         ],

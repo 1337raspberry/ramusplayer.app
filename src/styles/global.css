@@ -40,8 +40,8 @@
   --step--1: 0.875rem;
   --step-0: clamp(1.0625rem, 0.99rem + 0.3vw, 1.1875rem);
   --step-1: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
-  --step-3: clamp(2.25rem, 1.4rem + 3.4vw, 4rem);
-  --step-4: clamp(2.75rem, 1.6rem + 4.8vw, 5.75rem);
+  --step-3: clamp(2.9rem, 1.8rem + 4.4vw, 5.2rem);
+  --step-4: clamp(3.5rem, 2rem + 6.2vw, 7.5rem);
 
   transition:
     --tint-a 1.4s var(--ease-out),
@@ -122,10 +122,9 @@ h2,
 h3 {
   margin: 0;
   font-family: var(--font-display);
-  font-weight: 700;
-  font-variation-settings: "wdth" 92;
-  letter-spacing: -0.035em;
-  line-height: 1;
+  font-weight: 800;
+  letter-spacing: 0;
+  line-height: 0.92;
   text-wrap: balance;
 }
 
@@ -194,7 +193,7 @@ html {
 /* Two-tone headings: the statement in full ink, the continuation dimmed. */
 .headline {
   font-size: var(--step-3);
-  max-width: 18ch;
+  max-width: 24ch;
 }
 
 .headline .more {

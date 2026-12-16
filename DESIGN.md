@@ -16,26 +16,23 @@ colors:
   tint-b: "#6e6264"
 typography:
   display:
-    fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
-    fontSize: "clamp(2.75rem, 1.6rem + 4.8vw, 5.75rem)"
-    fontWeight: 750
-    lineHeight: 0.95
-    letterSpacing: "-0.025em"
-    fontVariation: "\"wdth\" 92"
+    fontFamily: "Big Shoulders Display, system-ui, sans-serif"
+    fontSize: "clamp(3.5rem, 2rem + 6.2vw, 7.5rem)"
+    fontWeight: 800
+    lineHeight: 0.9
+    letterSpacing: "0"
   headline:
-    fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
-    fontSize: "clamp(2.25rem, 1.4rem + 3.4vw, 4rem)"
-    fontWeight: 700
-    lineHeight: 1
-    letterSpacing: "-0.035em"
-    fontVariation: "\"wdth\" 92"
+    fontFamily: "Big Shoulders Display, system-ui, sans-serif"
+    fontSize: "clamp(2.9rem, 1.8rem + 4.4vw, 5.2rem)"
+    fontWeight: 800
+    lineHeight: 0.92
+    letterSpacing: "0"
   title:
-    fontFamily: "Bricolage Grotesque, system-ui, sans-serif"
-    fontSize: "clamp(1.6rem, 1.2rem + 1.4vw, 2.25rem)"
-    fontWeight: 700
-    lineHeight: 1
-    letterSpacing: "-0.03em"
-    fontVariation: "\"wdth\" 92"
+    fontFamily: "Big Shoulders Display, system-ui, sans-serif"
+    fontSize: "clamp(2rem, 1.5rem + 1.8vw, 2.9rem)"
+    fontWeight: 800
+    lineHeight: 0.92
+    letterSpacing: "0"
   lede:
     fontFamily: "Inter, system-ui, sans-serif"
     fontSize: "clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem)"
@@ -117,7 +114,7 @@ components:
 
 The site borrows the app's own trick: ramus repaints its window from whatever album is playing, and this page repaints its backdrop from the album art in whichever section holds the middle of the viewport. Everything sits on one continuous near-black scroll. Each feature lands once, at full size, as the real app at work inside a rounded window frame, with a two-tone lowercase headline beside or above it. Depth comes from light, not from cards: two soft colour washes in opposite corners of a fixed backdrop, and windows that throw long, soft shadows onto it.
 
-The tone is dry and plain. Display type is a slightly condensed, heavy Bricolage Grotesque, always lowercase, so a bright statement runs straight into a dimmed continuation. Body text is Inter, the app's own face. JetBrains Mono is kept for the facts a sysadmin would check: versions, file sizes, requirements, the SideStore URL. Coral, taken from the logo, is the only colour that never changes. It marks what to download and where focus sits, and nothing else.
+The tone is dry and plain. Display type is Big Shoulders Display, a condensed, heavy poster face, always lowercase and set large like a gig poster, so a bright statement runs straight into a dimmed continuation. Body text is Inter, the app's own face. JetBrains Mono is kept for the facts a sysadmin would check: versions, file sizes, requirements, the SideStore URL. Coral, taken from the logo, is the only colour that never changes. It marks what to download and where focus sits, and nothing else.
 
 Density is low. Sections breathe on generous vertical padding, copy stays short, and two quiet devices carry any list: ruled rows separated by hairlines, and a genre tree in the app's sidebar style. The page turns down the startup landing-page formula of a glowing gradient hero over a grid of identical feature cards.
 
@@ -159,16 +156,16 @@ A near-black violet ground under a moving pair of album-art tints, three steps o
 
 ## Typography
 
-**Display Font:** Bricolage Grotesque (with system-ui, sans-serif), variable 200–800, self-hosted
+**Display Font:** Big Shoulders Display (with system-ui, sans-serif), variable 600–900, Latin subset, self-hosted
 **Body Font:** Inter (with system-ui, sans-serif), variable 100–900, self-hosted
 **Label/Mono Font:** JetBrains Mono (with ui-monospace, monospace), variable 100–800, self-hosted
 
-**Character:** A slightly condensed, heavy grotesque with a bit of quirk, set tight and lowercase, over the app's own neutral Inter. The mono is kept for numbers and filenames, so facts look like facts.
+**Character:** A condensed, heavy poster grotesque, set large and lowercase at its natural spacing, over the app's own neutral Inter. The mono is kept for numbers and filenames, so facts look like facts.
 
 ### Hierarchy
-- **Display** (750, `clamp(2.75rem, 1.6rem + 4.8vw, 5.75rem)`, line-height 0.95, width axis 92): the hero H1 only, about 15ch wide, centred. The privacy statement reuses the same size at 700.
-- **Headline** (700, `clamp(2.25rem, 1.4rem + 3.4vw, 4rem)`, line-height 1, tracking -0.035em, width axis 92): every section's H2, two-tone, capped at 11–20ch depending on layout, balanced wrapping.
-- **Title** (700, `clamp(1.6rem, 1.2rem + 1.4vw, 2.25rem)`, tracking -0.03em): platform names in the downloads list. Run-in headings in the extras list use the display face at 650, lede size.
+- **Display** (800, `clamp(3.5rem, 2rem + 6.2vw, 7.5rem)`, line-height 0.9, no added tracking): the hero H1 only, capped at 20ch so it sets in two lines on a desktop, centred. The privacy statement reuses the same size.
+- **Headline** (800, `clamp(2.9rem, 1.8rem + 4.4vw, 5.2rem)`, line-height 0.92, no added tracking): every section's H2, capped at 14–26ch depending on layout, balanced wrapping. The caps are in `ch`, which is narrow in a condensed face.
+- **Title** (800, `clamp(2rem, 1.5rem + 1.8vw, 2.9rem)`): platform names in the downloads list. Below about 30px the display face drops to 700 with +0.01em tracking and is set about 1.2 times the surrounding text, since it runs small: the run-in headings in the extras list, sub-page section headings, credits titles and the wordmark.
 - **Lede** (400, `clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem)`, line-height 1.5, Mist Ink): the one paragraph under each headline, at most 62ch (46ch in the hero).
 - **Body** (400, `clamp(1.0625rem, 0.99rem + 0.3vw, 1.1875rem)`, line-height 1.55, Inter features cv11 and ss01): running text, pretty wrapping.
 - **Label** (JetBrains Mono 400, 0.75–0.8rem, ligatures off): version strings, file sizes, requirements, the film's duration, the SideStore URL.

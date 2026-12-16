@@ -21,7 +21,7 @@ related_targets: []
 
 THESIS: ramus's own trick applied to its own page. One continuous dark scroll in which each big feature lands once, at full size, shown working rather than described, and the page re-tints from the album art on screen the way the app does. It refuses the gradient-glow hero over a grid of identical feature cards.
 
-OWN-WORLD: a near-black ground tinted per section from the album art in that section's screenshot, with the logo's coral as the only constant accent (download buttons, focus rings). The main material is real app UI: full-colour screenshots and loops in rounded window frames, plus a live genre tree drawn in the app's own sidebar style. Type: lowercase Bricolage Grotesque display set in two tones (a bright statement, then a dimmed continuation), Inter body to match the app, JetBrains Mono for files, sizes and versions. Floating translucent nav.
+OWN-WORLD: a near-black ground tinted per section from the album art in that section's screenshot, with the logo's coral as the only constant accent (download buttons, focus rings). The main material is real app UI: full-colour screenshots and loops in rounded window frames, plus a live genre tree drawn in the app's own sidebar style. Type: lowercase Big Shoulders Display headlines set in two tones (a bright statement, then a dimmed continuation), Inter body to match the app, JetBrains Mono for files, sizes and versions. Floating translucent nav.
 
 STORY: the visitor understands that ramus shows their Plex library as a tree of genres, believes it from the live tree and the real screenshots, sees each major feature once, and leaves with the right installer or the repo, with requirements and the unsigned-build caveat stated plainly.
 
