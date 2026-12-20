@@ -32,6 +32,3 @@ dist/
 
 # browser automation output
 .playwright-mcp/
-
-# local agent notes
-CLAUDE.md
