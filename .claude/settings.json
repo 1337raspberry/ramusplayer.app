@@ -9,5 +9,36 @@
   },
   "enabledPlugins": {
     "impeccable@impeccable": true
+  },
+  "permissions": {
+    "ask": [
+      "Edit(/.claude/hooks/**)",
+      "Write(/.claude/hooks/**)",
+      "Edit(/.claude/settings.json)",
+      "Write(/.claude/settings.json)",
+      "Edit(/scripts/check.mjs)",
+      "Write(/scripts/check.mjs)"
+    ],
+    "deny": [
+      "Edit(/src/data/genres.json)",
+      "Write(/src/data/genres.json)",
+      "Edit(/src/data/demo-credits.json)",
+      "Write(/src/data/demo-credits.json)"
+    ]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": ["${CLAUDE_PROJECT_DIR}/.claude/hooks/on-stop.mjs"],
+            "timeout": 300,
+            "statusMessage": "Checking the site build"
+          }
+        ]
+      }
+    ]
   }
 }
