@@ -38,6 +38,12 @@ jobs:
         uses: withastro/action@3eafd002e65cc31b4f0eae0bb05450d521562247 # v6.1.3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Check the built site
+        # Runs the same checks as a local `node scripts/check.mjs`, against the
+        # dist/ just built (node, pnpm and dependencies come from the step
+        # above). A failure fails this job, so the deploy job does not run and
+        # the previous deployment stays live.
+        run: node scripts/check.mjs --skip-build
 
   deploy:
     needs: build

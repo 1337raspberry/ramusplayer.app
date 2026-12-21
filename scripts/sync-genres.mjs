@@ -1,14 +1,17 @@
 // Regenerates src/data/genres.json from the genre tree bundled with ramus.
-// Usage: node scripts/sync-genres.mjs <path to ramus-tauri/data/open.json>
+// Usage: node scripts/sync-genres.mjs <path to ramus-tauri/data/open.json> [--check]
+//   --check  compare instead of writing; exit 1 if the file is out of date
 //
 // The tree ships with the app (derived from the beets project's
 // genres-tree.yaml, MIT, (c) Adrian Sampson). The site keeps only what the
 // explorer needs: names, alternative names and nesting.
 import { readFileSync, writeFileSync } from "node:fs";
 
-const source = process.argv[2];
+const args = process.argv.slice(2);
+const check = args.includes("--check");
+const source = args.find((a) => a !== "--check");
 if (!source) {
-  console.error("usage: node scripts/sync-genres.mjs <path/to/open.json>");
+  console.error("usage: node scripts/sync-genres.mjs <path/to/open.json> [--check]");
   process.exit(1);
 }
 
@@ -27,7 +30,18 @@ const trim = (node) => {
 
 const tree = genres.map(trim);
 const target = new URL("../src/data/genres.json", import.meta.url);
-writeFileSync(target, JSON.stringify(tree));
+const json = JSON.stringify(tree);
+
+if (check) {
+  if (readFileSync(target, "utf8") !== json) {
+    console.error(`src/data/genres.json is out of date with ${source}; run node scripts/sync-genres.mjs ${source}`);
+    process.exit(1);
+  }
+  console.log("src/data/genres.json is in sync");
+  process.exit(0);
+}
+
+writeFileSync(target, json);
 
 let count = 0;
 const names = new Set();
